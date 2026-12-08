@@ -102,5 +102,6 @@ MIT License. Copyright (c) 2026 Datrick, Inc. Free to run, change and share, wit
 ## From the same people
 
 - A wider review of monitoring, backups, recovery, performance, access and ownership: [database health assessment](https://datrick.com/database-health-assessment)
+- Databases that came with an acquisition, and what to decide about each: [database consolidation after an acquisition](https://datrick.com/database-consolidation-after-acquisition)
 - Ongoing operations: [PostgreSQL DBA services](https://datrick.com/postgresql-dba-services)
 - Contact: info@datrick.com
